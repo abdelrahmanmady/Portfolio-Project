@@ -1,0 +1,12 @@
+<nav class="navbar" [class.scrolled]="isScrolled">
+    <div class="container navbar-content">
+        <a routerLink="/" class="logo">Alex<span class="dot">.</span></a>
+
+        <div class="nav-links">
+            <a (click)="scrollTo('about')">About</a>
+            <a (click)="scrollTo('experience')">Experience</a>
+            <a (click)="scrollTo('projects')">Projects</a>
+            <a (click)="scrollTo('contact')" class="btn btn-primary btn-sm">Contact</a>
+        </div>
+    </div>
+</nav>

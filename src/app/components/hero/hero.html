@@ -1,0 +1,20 @@
+<section class="hero-section">
+    <div class="container hero-content">
+        <div class="hero-text animate-fade-in">
+            <span class="greeting">Hello, I'm</span>
+            <h1 class="name text-gradient">{{ profile.name }}</h1>
+            <h2 class="role">{{ profile.role }}</h2>
+            <p class="tagline">{{ profile.tagline }}</p>
+
+            <div class="cta-group">
+                <a (click)="scrollTo('projects')" class="btn btn-primary">View Work</a>
+                <a (click)="scrollTo('contact')" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="glow-circle"></div>
+            <!-- Abstract visual or 3D element could go here -->
+        </div>
+    </div>
+</section>

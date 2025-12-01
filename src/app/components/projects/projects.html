@@ -1,0 +1,22 @@
+<section id="projects" class="section">
+    <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="glass-card project-card" *ngFor="let project of projects">
+                <div class="project-image">
+                    <img [src]="project.image" [alt]="project.title" loading="lazy">
+                    <div class="project-overlay">
+                        <a [href]="project.link" target="_blank" class="btn btn-primary">View Project</a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">{{ project.title }}</h3>
+                    <p class="project-desc">{{ project.description }}</p>
+                    <div class="project-tags">
+                        <span class="tag" *ngFor="let tag of project.tags">{{ tag }}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

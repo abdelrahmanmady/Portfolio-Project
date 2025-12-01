@@ -1,0 +1,20 @@
+<section id="about" class="section about-section">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="glass-card about-card">
+            <p class="about-text">{{ profile.about }}</p>
+            <div class="skills-grid">
+                <!-- Placeholder skills, could be moved to data service -->
+                <div class="skill-tag">Angular</div>
+                <div class="skill-tag">TypeScript</div>
+                <div class="skill-tag">Node.js</div>
+                <div class="skill-tag">HTML5 & CSS3</div>
+                <div class="skill-tag">RxJS</div>
+                <div class="skill-tag">Git</div>
+            </div>
+            <div class="resume-action">
+                <a [href]="profile.resumeLink" target="_blank" class="btn btn-outline">Download Resume</a>
+            </div>
+        </div>
+    </div>
+</section>
